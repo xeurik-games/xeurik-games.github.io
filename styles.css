@@ -82,6 +82,10 @@ h1, h2, h3 { font-family: var(--display); font-weight: 800; }
 .button.ghost:hover { background: #5865f2; border-color: #5865f2; filter: none; }
 .button.discord { gap: 12px; color: #fff; background: #5865f2; box-shadow: 0 4px 0 #2b2f7a, 0 18px 40px #5865f244; }
 .button.discord > span { margin-left: 8px; }
+.button.store { gap: 12px; color: var(--text); background: #ffffff0d; border: 1px solid #ffffff2e; box-shadow: none; }
+.button.store:hover { background: #ffffff1f; border-color: #ffffff55; filter: none; }
+.store-icon { flex: none; color: #7be0b5; }
+.game-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
 /* ---------- Hero ---------- */
 .hero {
